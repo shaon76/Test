@@ -1,0 +1,7 @@
+{
+  "name": "Leadburg HR Management System",
+  "description": "A comprehensive, AI-driven HRMS for Leadburg Education, featuring automated leave management, employee lifecycle tracking, and professional AI insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
